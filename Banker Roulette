@@ -1,0 +1,10 @@
+#Figure out how to pick a random name from the list of friends
+
+
+import random
+friend= ["Alice", "Bob", "Charlie", "David", "Emanuel"]
+print(random.choice(friend))
+
+#by index to genrate random names
+random_index=random.randint(a=0, b=4)
+print(friend[random_index])
