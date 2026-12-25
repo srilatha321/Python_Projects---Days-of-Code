@@ -1,0 +1,15 @@
+student_scores = {
+    'Harry': 88,
+    'Ron': 78,
+    'Hermione': 95,
+    'Draco': 75,
+    'Neville': 60
+}
+student_scores['Harry']="Exceeds Expectations"
+student_scores['Ron']="Acceptable"
+student_scores['Hermione']="Outstanding"
+student_scores['Draco']="Acceptable"
+student_scores['Neville']="Fail"
+
+for student_grades in student_scores:
+    print(student_scores[student_grades])
